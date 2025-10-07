@@ -1,4 +1,20 @@
 {
   "name": "mbapp",
-  "displayName": "mbapp"
+  "displayName": "మన బొలిశెట్టి | Mana Bolisetti",
+  "version": "1.0.0",
+  "description": "Official mobile app for మన బొలిశెట్టి - Government services and updates",
+  "author": "Mana Bolisetti",
+  "orientation": "portrait",
+  "theme": {
+    "colors": {
+      "primary": "#FFD700",
+      "background": "#F5F5F5"
+    }
+  },
+  "splash": {
+    "image": "./src/assets/images/logo.png",
+    "resizeMode": "contain",
+    "backgroundColor": "#FFD700"
+  },
+  "icon": "./src/assets/images/logo.png"
 }
